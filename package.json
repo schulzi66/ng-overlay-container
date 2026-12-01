@@ -20,7 +20,7 @@
     "@angular/material": "^22.0.2"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^22.2.2",
+    "@angular-devkit/build-angular": "^22.3.0",
     "@angular/animations": "22.2.1",
     "@angular/cli": "22.2.3",
     "@angular/compiler": "22.2.1",
