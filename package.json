@@ -40,7 +40,7 @@
     "karma-coverage-istanbul-reporter": "~3.0.3",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "^2.2.0",
-    "katex": "^0.19.0",
+    "katex": "^0.18.11",
     "marked": "^18.0.5",
     "marked-katex-extension": "^5.1.13",
     "ng-packagr": "22.0.0",
@@ -51,5 +51,9 @@
     "tslib": "^2.8.1",
     "typescript": "~6.0.3",
     "zone.js": "~0.16.2"
+  },
+  "overrides": {
+    "terser": "^5.51.3",
+    "http-proxy-middleware": "^4.2.2"
   }
 }
